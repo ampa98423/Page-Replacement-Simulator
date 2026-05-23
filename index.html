@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page Replacement Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Page Replacement Simulator</h2>
+
+Reference String (separate numbers with spaces):
+<br>
+<input id="input" type="text">
+
+<br><br>
+
+Frame Size:
+<br>
+<input id="framesize" type="number" value="3">
+
+<br><br>
+
+Algorithm:
+<br>
+<select id="algo">
+    <option value="FIFO">FIFO</option>
+    <option value="LRU">LRU</option>
+    <option value="OPT">OPT</option>
+</select>
+
+<br><br>
+
+<button onclick="run()">Run</button>
+
+<div id="output"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

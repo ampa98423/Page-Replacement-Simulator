@@ -1,0 +1,71 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+    text-align: center;
+    margin-top: 50px;
+    background-color: #3D3D3D;
+    color: white;
+    font-size: 18px;
+}
+
+input, select {
+    padding: 8px;
+    width: 250px;
+    margin: 15px 5px 25px 5px;
+    background-color: #2b2b2b;
+    color: white;
+    border: 1px solid #555;
+}
+
+button {
+    padding: 12px 30px;
+    font-size: 16px;
+    background-color: #28a745;
+    color: white;
+    border: 2px solid #1e7e34;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+h2 {
+    margin-bottom: 50px;
+    font-size: 35px;
+}
+
+#output {
+    margin-top: 20px;
+    text-align: left;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 20px;
+    font-family: monospace;
+}
+
+.line {
+    margin: 6px 0;
+}
+
+.col {
+    display: inline-block;
+    width: 150px;
+}
+
+.hit {
+    color: #00ff66;
+    font-weight: bold;
+}
+
+.fault {
+    color: #ff4d4d;
+    font-weight: bold;
+}
+
+.summary {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+}
